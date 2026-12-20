@@ -3,6 +3,8 @@ name = "verdideck"
 version = "1.0.4"
 description = "Keyboard-driven TUI frontend for AiiDA verdi CLI"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
 classifiers = [
   "Programming Language :: Python :: 3",
