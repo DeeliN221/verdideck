@@ -87,4 +87,4 @@ Found a command that does not display correctly? [Open an issue](https://github.
 
 Inspired by [lazygit](https://github.com/jesseduffield/lazygit) and [lazydocker](https://github.com/jesseduffield/lazydocker). VerdiDeck is an independent project, not an official AiiDA distribution.
 
-Licensed under [MIT](LICENSE).
+Original VerdiDeck code and documentation are licensed under [MITNC-1.0](LICENSE). Third-party components retain their own licenses.
